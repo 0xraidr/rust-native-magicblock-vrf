@@ -1,4 +1,4 @@
-# rust-native-vrf-example
+# native-rust-vrf-example
 
 Native Solana program (no Anchor) that uses **MagicBlock Ephemeral VRF** via `ephemeral-vrf-sdk`: the user **requests** randomness; the **VRF program** **callbacks** with 32 bytes; you **derive** a value (e.g. 1–10) and store it in `PlayerState`.
 
