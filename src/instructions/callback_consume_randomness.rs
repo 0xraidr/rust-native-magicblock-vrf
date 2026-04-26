@@ -51,8 +51,8 @@ pub fn process(
     }
 
     // p.random_value = rnd::random_u64(randomness);
-    let roll_1_to_10 = rnd::random_u8_with_range(randomness, 1, 10) as u64;
-    p.random_value = roll_1_to_10;
+    let roll_1_to_6 = rnd::random_u8_with_range(randomness, 1, 6) as u64;
+    p.random_value = roll_1_to_6;
 
     let out = borsh::to_vec(&p).map_err(|_| ProgramError::InvalidAccountData)?;
     let mut data = player.try_borrow_mut_data()?;

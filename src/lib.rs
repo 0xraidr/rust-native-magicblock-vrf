@@ -1,10 +1,9 @@
 //! On-chain program crate root. The Solana runtime loads this library and calls into
 //! `entrypoint::process_instruction` (see `entrypoint` module).
 //!
-//! [Ephemeral Rollups](https://docs.magicblock.gg/) support uses [`ephemeral_rollups_sdk`].
+//! VRF integration uses [`ephemeral_vrf_sdk`] (see `request_randomness` / `callback_consume_randomness`).
 #![forbid(unsafe_code)]
 
-pub use ephemeral_rollups_sdk;
 use solana_program::declare_id;
 
 pub mod entrypoint;
